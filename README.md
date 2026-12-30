@@ -54,6 +54,7 @@ The table below lists leading commercial SaaS bookkeeping and accounting solutio
 | **[Patriot Accounting](https://www.patriotsoftware.com/)** | **~$30M ARR** (Private, Estimated) | **$20/month** (Basic Accounting plan) | **30-Day Free Trial** (Unlimited invoices, estimates, and customer transactions) | Simple, budget-friendly accounting software designed specifically for US small businesses. |
 | **[Manager.io](https://www.manager.io/)** | **~$15M Valuation** (Private, Estimated) | **$0/month** (Desktop Edition); **$49/month** (Cloud Edition) | **Free Forever Desktop Edition** (1 local user, full accounting feature set without time limits) | Single-user offline desktop software or multi-user self-hosted/cloud accounting suite. |
 | **[Kashoo](https://kashoo.com/)** | **~$5M ARR** (Private, Estimated) | **$18/month** (Billed annually at $216/yr) or $30/mo | **14-Day Free Trial** (Full access to automated machine-learning income & expense matching) | Simple automated accounting app focused on quick income/expense classification for freelancers. |
+| **[Octobooks](https://octobooks.ai)** | **Early-stage** (OCTOBOOKS LTD, bootstrapped) | **£15/month** (€19/month, Solo plan) | **7-Day Free Trial** (no card required) | Cloud accounting for sole traders and small companies in the UK, Germany and Austria: invoicing and e-invoicing, bank matching, VAT return figures, and bookkeeping straight from Claude through a remote MCP connector. |
 
 ---
 
